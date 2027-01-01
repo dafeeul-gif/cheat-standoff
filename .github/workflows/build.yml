@@ -1,4 +1,4 @@
-  name: Build DLL
+name: Build DLL
 on: [push, workflow_dispatch]
 jobs:
   build:
@@ -14,4 +14,3 @@ jobs:
       with:
         name: Standoff2Cheat
         path: x64/Release/opengl32.dll
-        
